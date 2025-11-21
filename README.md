@@ -1,7 +1,7 @@
 # CUDA Programming
 
 ## Environment:
-- OS ubuntu 22.04
+- OS: ubuntu 22.04
 - GPU: NVIDIA GEFORCE 940MX (Compute Capability 5.0)
 
 ## Installation:
